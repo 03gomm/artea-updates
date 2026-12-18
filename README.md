@@ -1,4 +1,21 @@
-# 알테어 리소스 런처
+# 알테어 Windows 런처
+
+[Windows 64비트 설치 파일 다운로드](https://github.com/03gomm/artea-updates/releases/download/desktop-v1.0.1/ArteaDesktop-win-Setup.exe) · [1.0.1 변경 내역과 SHA-256](https://github.com/03gomm/artea-updates/releases/tag/desktop-v1.0.1)
+
+**별도로 받은 알테어 2026-12-18 본편 ZIP이 필요합니다.** GitHub에서는 런처와 업데이트만 제공합니다.
+
+1. 게임을 종료하고 설치 프로그램을 실행하세요. Windows용 .NET Desktop Runtime 10(x64)이 필요합니다. 현재 설치 파일은 Windows 게시자 인증서가 없습니다. 보안 프로그램이 차단하면 설치를 중단하고 표시된 알림을 개발자에게 알려 주세요.
+2. 시작 메뉴의 **알테어**를 열고 **기존 게임 연결**에서 원본 ZIP 또는 압축을 푼 폴더의 `Game.exe`를 선택하세요. 원본 파일이 수정됐다면 최초 배포 ZIP을 선택하세요.
+3. 연결이 끝나면 **게임 시작 → 이어하기**를 선택하세요. 이후에도 시작 메뉴의 알테어로 실행해야 새 로직이 적용됩니다. 예전 폴더의 실행 파일은 그대로 남습니다.
+
+런처를 열면 새 버전을 확인하고 서명을 검증한 뒤 변경분을 받습니다. 인터넷에 연결할 수 없으면 기존 설치본으로 플레이할 수 있습니다. 업데이트에 반복해서 실패하면 새 설치본을 확인하세요.
+
+같은 PC와 Windows 계정의 `%APPDATA%\Artea - Marmo\Game.rxdata`를 사용합니다. 로직을 바꾸기 전에 기존 리포트를 `%LOCALAPPDATA%\ArteaLibrary\backups`에 복사합니다. 다른 PC로 세이브를 옮기려면 게임을 종료하고 직접 백업해야 합니다. 플레이 기록을 GitHub에 보내지 않습니다.
+
+---
+
+<details>
+<summary>기존 HTML 리소스 도구 사용법 · 원본 폴더에만 적용</summary>
 
 [런처 한 파일 다운로드](https://github.com/03gomm/artea-updates/releases/latest/download/ArteaLauncher.html) · [릴리스와 변경 내역](https://github.com/03gomm/artea-updates/releases)
 
@@ -23,5 +40,7 @@ Windows용 알테어 테스트 빌드를 이미 가지고 있는 분을 위한 �
 ## 2026.12.18.1
 
 첫 패치는 기존 ZIP의 `실행 안내.txt` 한 개만 갱신합니다. 리소스 런처는 폴더에서 읽은 파일이나 플레이 기록을 서버에 보내지 않습니다.
+
+</details>
 
 made by 김든든
