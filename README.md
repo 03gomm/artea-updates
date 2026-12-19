@@ -1,6 +1,6 @@
 # 알테어 Windows 런처
 
-[Windows 64비트 설치 파일 다운로드](https://github.com/03gomm/artea-updates/releases/download/desktop-v1.0.3/ArteaDesktop-win-Setup.exe) · [1.0.3 변경 내역과 SHA-256](https://github.com/03gomm/artea-updates/releases/tag/desktop-v1.0.3)
+[Windows 64비트 설치 파일 다운로드](https://github.com/03gomm/artea-launcher/releases/download/v1.0.4/ArteaDesktop-win-Setup.exe) · [1.0.4 변경 내역과 SHA-256](https://github.com/03gomm/artea-updates/releases/tag/desktop-v1.0.4)
 
 **별도로 받은 알테어 2026-12-18 본편 ZIP이 필요합니다.** GitHub에서는 런처와 업데이트만 제공합니다.
 
@@ -12,7 +12,13 @@
 
 같은 PC와 Windows 계정의 `%APPDATA%\Artea - Marmo\Game.rxdata`를 사용합니다. 로직을 바꾸기 전에 기존 리포트를 `%LOCALAPPDATA%\ArteaLibrary\backups`에 복사합니다. 다른 PC로 세이브를 옮기려면 게임을 종료하고 직접 백업해야 합니다. 플레이 기록을 GitHub에 보내지 않습니다.
 
-## 1.0.3에서 별명 바꾸기
+## 1.0.4 올림포 설산
+
+배지 8개를 모아 올림포 시내 리그 접수원에게 말을 거세요. 설산 계단을 오른 뒤 오른쪽으로 돌아 다시 북쪽으로 올라가면 대신전입니다. 하산하려면 산길 남쪽 계단으로 내려가세요.
+
+세타 스타디움과 런웨이, 마리나 유람선, 리바 정원관에도 새 입체 외관이 적용됩니다. 1.0.3을 최신 상태로 쓰고 있었다면 런처 차분과 게임 변경분의 합계는 약 3.4 MB입니다.
+
+## 별명 바꾸기
 
 게임 메뉴에서 **포켓몬 → 원하는 포켓몬 → 별명 짓기**를 선택하고 10자 이내로 입력하세요.
 
